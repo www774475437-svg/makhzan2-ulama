@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: "17 3 * * 1" # weekly: picks up books added to the library's list
 
 permissions:
   contents: write
